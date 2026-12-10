@@ -10,7 +10,7 @@ and can be used alone. Together they cover the path from a business model to a w
 
 | Library | What it does | Status |
 |---|---|---|
-| [**Honu.EntityBlueprint**](https://github.com/honu-dotnet/Honu.EntityBlueprint) | Neutral business model in YAML (EAR notation) as the single source of truth. Generates persistence code for XPO, EF Core and LiteDB. Generated code lives in `.Design.cs` files, your code in partial classes. | In development |
+| [**Honu.EntityBlueprint**](https://github.com/honu-dotnet/Honu.EntityBlueprint) | Describe your domain model once in a *blueprint*, a compact YAML file with entities, enums, relations and mixins. The `honu-blueprint` tool generates XPO, EF Core and LiteDB code and Mermaid ER diagrams. Generated code lives in `*.g.cs` files, your code in partial classes. | [![NuGet](https://img.shields.io/nuget/vpre/Honu.EntityBlueprint.Tool.svg)](https://www.nuget.org/packages/Honu.EntityBlueprint.Tool/) Preview |
 | **Honu.Maui** | Enterprise workflow for .NET MAUI: List–Detail–Edit flows per entity (EntityFlow), wizard, navigation, toolbar, controls and data adapters. | Coming soon |
 | **Honu.LocaleNames** | Localized names of countries, languages and currencies based on CLDR data, independent of platform culture behaviour. Successor of LocaleNames. | Coming soon |
 
