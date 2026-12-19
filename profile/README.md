@@ -12,7 +12,7 @@ and can be used alone. Together they cover the path from a business model throug
 |---|---|---|
 | [**Honu.EntityBlueprint**](https://github.com/honu-dotnet/Honu.EntityBlueprint) | Describe your domain model once in a *blueprint*, a compact YAML file with entities, enums, relations, mixins and inheritance. The `honu-blueprint` tool generates XPO, EF Core and LiteDB code, DTOs and Mermaid ER diagrams. Generated code lives in `*.g.cs` files, your code in partial classes. Built-in instructions let AI coding agents edit the blueprint and regenerate. | [![NuGet](https://img.shields.io/nuget/vpre/Honu.EntityBlueprint.Tool.svg)](https://www.nuget.org/packages/Honu.EntityBlueprint.Tool/) Preview |
 | [**Honu.OData**](https://github.com/honu-dotnet/Honu.OData) | OData v4 services for DevExpress XPO and EF Core models without writing a controller per entity. Generic controllers for every published entity type, several services with their own models and route prefixes in one app, full CRUD with navigations and `$ref` links, and contract checks between client types and the service model. | [![NuGet](https://img.shields.io/nuget/vpre/Honu.OData.Core.svg)](https://www.nuget.org/packages/Honu.OData.Core/) Preview |
-| **Honu.Maui** | Enterprise workflow for .NET MAUI: List–Detail–Edit flows per entity (EntityFlow), wizard, navigation, toolbar, controls and data adapters. | Coming soon |
+| [**Honu.Maui**](https://github.com/honu-dotnet/Honu.Maui) | Lists, details and edit forms for .NET MAUI business apps, without writing them again for every entity. EntityFlow adds search, sorting, filters, paging, saving and the question about unsaved changes, over EF Core, DevExpress XPO or an OData service with an offline cache. Navigation, toolbar, wizard and popups can be used on their own. | First release in preparation, [source](https://github.com/honu-dotnet/Honu.Maui) and [wiki](https://github.com/honu-dotnet/Honu.Maui/wiki) available |
 | **Honu.LocaleNames** | Localized names of countries, languages and currencies based on CLDR data, independent of platform culture behaviour. Successor of LocaleNames. | Coming soon |
 
 ## Principles
@@ -24,4 +24,4 @@ and can be used alone. Together they cover the path from a business model throug
 
 ## Packages
 
-All packages are published on NuGet under the `Honu.` prefix.
+Packages are published on [NuGet](https://www.nuget.org/packages?q=Honu.) under the `Honu.` prefix.
