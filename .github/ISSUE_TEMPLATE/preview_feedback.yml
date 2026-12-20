@@ -1,0 +1,25 @@
+name: Preview feedback
+description: You tried a preview. Tell us how it went.
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Package and version
+      placeholder: Honu.OData.Core 1.0.0-preview.3
+    validations:
+      required: true
+
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: The .NET version and the system you used.
+      placeholder: .NET 11, Windows 11
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What you tried, what worked, what was unclear or missing.
+    validations:
+      required: true
